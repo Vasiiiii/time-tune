@@ -1,0 +1,12 @@
+{
+  "name": "Time Tune",
+  "short_name": "Time Tune",
+  "description": "Plan your day, build routines, see where your time goes.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#120D0F",
+  "theme_color": "#120D0F",
+  "icons": [
+    { "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
